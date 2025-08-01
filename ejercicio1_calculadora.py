@@ -1,29 +1,26 @@
 """
-Ejercicio 1: Operaciones Matemáticas Básicas
-Calculadora que realiza operaciones básicas con validación de datos
+Ejercicio 1: Las operaciones basicas de una calculadora
 """
 
 def obtener_numero(mensaje):
-    """Solicita un número al usuario con validación"""
+    """Solicita un numero al usuario con validacin"""
     while True:
         try:
             numero = float(input(mensaje))
             return numero
         except ValueError:
-            print("Error: Por favor ingrese un número válido.")
+            print("Vuelva a intentar por favor ingrese un número valido.")
 
-def mostrar_menu():
-    """Muestra el menú de operaciones disponibles"""
-    print("\n=== CALCULADORA ===")
+def mostra_menu():
+    """Muestra el menu de operaciones disponible"""
     print("1. Suma")
     print("2. Resta")
-    print("3. Multiplicación")
+    print("3. Multiplicacion")
     print("4. División")
     print("5. Salir")
-    print("==================")
 
 def realizar_operacion(num1, num2, operacion):
-    """Realiza la operación matemática seleccionada"""
+    """Se hace una operacion matematica segun la opcion seleccionada"""
     try:
         if operacion == 1:
             resultado = num1 + num2
@@ -53,11 +50,11 @@ def realizar_operacion(num1, num2, operacion):
         return None
 
 def main():
-    """Función principal del programa"""
-    print("¡Bienvenido a la Calculadora!")
+    """funcion principal del programa"""
+    print("Bienvenido a la Calculadora!")
     
     while True:
-        mostrar_menu()
+        mostra_menu()
         
         try:
             opcion = int(input("Seleccione una opción (1-5): "))
@@ -70,21 +67,21 @@ def main():
                 print("Error: Opción no válida. Seleccione entre 1-5.")
                 continue
             
-            # Solicitar números
+            # Preguntamos los numero a ingresaar 
             num1 = obtener_numero("Ingrese el primer número: ")
             num2 = obtener_numero("Ingrese el segundo número: ")
             
-            # Realizar operación
+            # Realizamos la operacion con los numero y segun la opcion
             realizar_operacion(num1, num2, opcion)
             
-            # Preguntar si desea continuar
-            continuar = input("\n¿Desea realizar otra operación? (s/n): ").lower()
+            # si se quiere continuar
+            continuar = input("\nDesea realizar otra operación? (s/n): ").lower()
             if continuar != 's':
-                print("¡Gracias por usar la calculadora!")
+                print("Gracias por usar la calculadora!")
                 break
                 
         except ValueError:
-            print("Error: Por favor ingrese un número válido para la opción.")
+            print("Por favor ingrese un numero valido para la opcion.")
         except KeyboardInterrupt:
             print("\n\nPrograma interrumpido por el usuario. ¡Hasta luego!")
             break

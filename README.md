@@ -1,19 +1,12 @@
 # Ejercicios de Programación
 
-Este repositorio contiene tres ejercicios básicos de programación en Python.
+Repositorio con los ejercicios de program
 
-## 📋 Contenido
-
-- **Ejercicio 1**: Calculadora con operaciones básicas
-- **Ejercicio 2**: Analizador de frecuencia de palabras  
-- **Ejercicio 3**: Juego de adivinanzas numéricas
-
-## 🚀 Cómo ejecutar
+## Intrucciones para ejecutar
 
 ### Requisitos
 - Python 3.6 o superior
 
-### Instrucciones
 
 1. **Clona este repositorio:**
    ```bash
@@ -21,7 +14,7 @@ Este repositorio contiene tres ejercicios básicos de programación en Python.
    cd ejercicios-program
    ```
 
-2. **Ejecuta cualquier ejercicio:**
+2. **Comandos para ejercicios**
    
    **Ejercicio 1 - Calculadora:**
    ```bash
@@ -38,29 +31,3 @@ Este repositorio contiene tres ejercicios básicos de programación en Python.
    python ejercicio3_juego_adivinanza.py
    ```
 
-## 📝 Descripción de los ejercicios
-
-### Ejercicio 1: Calculadora
-- Operaciones: suma, resta, multiplicación, división
-- Validación de entrada de datos
-- Manejo de errores (división por cero)
-- Soporte para números decimales
-
-### Ejercicio 2: Analizador de texto
-- Cuenta la frecuencia de palabras en un texto
-- Normaliza texto (minúsculas, sin puntuación)
-- Muestra estadísticas detalladas
-- Incluye ejemplo de prueba
-
-### Ejercicio 3: Juego de adivinanzas
-- Número aleatorio en rango configurable
-- Intentos máximos calculados dinámicamente
-- Retroalimentación y pistas
-- Múltiples niveles de dificultad
-
-## 🎮 Uso rápido
-
-Simplemente ejecuta cualquier archivo `.py` y sigue las instrucciones en pantalla.
-
----
-*Ejercicios desarrollados como práctica de programación básica en Python*
